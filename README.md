@@ -3,9 +3,12 @@
 Computer Science student in Phnom Penh focused on **Data Analytics**, **Business Intelligence**, and **Credit Risk Analysis**.
 
 ### Tech Stack
-- **Data & Databases:** Python (`pandas`, `numpy`, `scipy`, `statsmodels`), PostgreSQL, SQL (CTEs, window functions, star schema)
-- **Visualization & BI:** Tableau, Streamlit, Plotly, Matplotlib, Seaborn
-- **Engineering:** `pytest`, Git, GitHub Actions CI
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
 
 ---
 
@@ -18,7 +21,7 @@ Computer Science student in Phnom Penh focused on **Data Analytics**, **Business
 2. **[Supply Chain Analytics](https://github.com/sovannara123/supply_chain_analytics)**
    - End-to-end supply chain analytics across 180K+ orders using Python, SQL, and an interactive dashboard to optimize logistics, inventory, and supplier performance.
 
-3. **[Credit Risk Analysis](https://github.com/sovannara123/Credit-Risk-)**
+3. **[Credit Risk Analytics](https://github.com/sovannara123/Credit-Risk-Analytics)**
    - Loaded 38,576 loan records into PostgreSQL and wrote SQL to measure default rates, interest rates, and profitability across credit grades (A–G) and borrower segments.
 
 ---
